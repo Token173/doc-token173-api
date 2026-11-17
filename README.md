@@ -2,7 +2,6 @@
 
 docs.token173.net 的 GitHub 镜像。线上文档站：https://docs.token173.net
 
-首页放三样东西：怎么拿到 Key、各家客户端填什么、模型 ID 对照。细节都在 `docs/` 目录里，按接口分文件。
 
 ## 三步开始用
 
@@ -12,7 +11,7 @@ docs.token173.net 的 GitHub 镜像。线上文档站：https://docs.token173.ne
 
 ## Base URL 对照表
 
-| 场景 | 填什么 | 注意 |
+| 场景 | 内容 | 注意 |
 |---|---|---|
 | OpenAI 兼容（GPT / Gemini / Grok / 国产模型） | `https://token173.net/v1` | 必须带 `/v1` |
 | Anthropic 协议（Claude / Claude Code） | `https://token173.net` | 不要带 `/v1` |
