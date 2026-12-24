@@ -108,7 +108,7 @@ Key 不完整、过期或被删。后台令牌页确认状态，重新复制一�
 ## 相关仓库
 
 - Claude 专题：[claude-api](https://github.com/Token173/claude-api)
-- Claude 5.6 专题：[claude-5.6](https://github.com/Token173/claude-5.6)
+- Claude 5.6 专题：[claude-5.6](https://github.com/Token173/claude-opus-5-6)
 - GPT 专题：[gpt-api](https://github.com/Token173/gpt-api)
 - Gemini 专题：[gemini-api](https://github.com/Token173/gemini-api)
 - 图像接口：[gpt-image-api](https://github.com/Token173/gpt-image-api)
