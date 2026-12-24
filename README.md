@@ -1,11 +1,11 @@
 # AI 中转 API 接入文档全集：Claude / GPT / Gemini / Grok 配置教程与接口说明
 
-docs.token173.net 的 GitHub 镜像。线上文档站：https://docs.token173.net
+docs.token173.net 的 GitHub 镜像。线上文档站：<https://docs.token173.net>
 
 
 ## 三步开始用
 
-1. 注册账号：https://token173.net 
+1. 注册账号：<https://token173.net> 
 2. 建令牌：后台左侧「令牌」→ 新建 → 复制 `sk-` 开头的字符串
 3. 填配置：按下面两张表选协议，改 Base URL 和 Key
 
