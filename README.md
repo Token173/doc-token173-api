@@ -2,6 +2,8 @@
 
 docs.token173.net 的 GitHub 镜像。线上文档站：<https://docs.token173.net>
 
+文档最近整理：2026-12-28。新增 `docs/models/` 新模型接入文档（GPT 6.1–6.3、Claude 5.6、Gemini 4、Grok 4.x），并补齐全部文档索引 [docs/README.md](docs/README.md)。
+
 
 ## 三步开始用
 
@@ -58,14 +60,25 @@ docs.token173.net 的 GitHub 镜像。线上文档站：<https://docs.token173.n
 curl https://token173.net/v1/chat/completions \
   -H "Authorization: Bearer sk-你的令牌" \
   -H "Content-Type: application/json" \
-  -d '{"model":"gpt-6.1-sol","messages":[{"role":"user","content":"在吗"}]}'
+  -d '{"model":"gpt-6.2-sol","messages":[{"role":"user","content":"在吗"}]}'
 ```
 
 有正常返回说明 Key 和网络都没问题，接着按各客户端文档配置。
 
 ## 文档目录
 
-`docs/` 下按接口分文件，每个文件是一份 OpenAPI 描述，可以直接导入 Postman 或 Apifox。想看某个接口的参数和返回结构，找对应的 md 文件即可。
+- **[docs/README.md](docs/README.md)**：全量文档索引，按「新模型接入 / 接入指南 / API 接口参考」分类。
+- **[docs/models/](docs/models/README.md)**：2026 年 9–12 月新模型文档，含规格、官方价格、评测口径、接入示例与从上一代迁移的注意事项。已覆盖：
+
+| 系列 | 模型 | 模型 ID |
+|---|---|---|
+| OpenAI | GPT-6.3 Astra / 6.2 Astra / 6.2 Sol / 6.1 Sol / 6.1 Terra | `gpt-6.3-astra` 等 |
+| Anthropic | Claude Opus 5.6 / Sonnet 5.6 | `claude-opus-5-6`、`claude-sonnet-5-6` |
+| Google | Gemini 4 Carbon / Argon | `gemini-4-carbon`、`gemini-4-argon` |
+| xAI | Grok 4.7 / 4.5 | `grok-4.7`、`grok-4.5` |
+
+- `docs/*m0.md`：接入指南与各客户端配置教程（117 篇）。
+- `docs/*e0.md`：API 接口参考，每个文件是一份 OpenAPI YAML 描述，可直接导入 Postman 或 Apifox（330 篇）。
 
 ## 常见客户端
 
@@ -108,7 +121,7 @@ Key 不完整、过期或被删。后台令牌页确认状态，重新复制一�
 ## 相关仓库
 
 - Claude 专题：[claude-api](https://github.com/Token173/claude-api)
-- Claude 5.6 专题：[claude-5.6](https://github.com/Token173/claude-opus-5-6)
+- Claude 5.6 专题：[claude-opus-5-6](https://github.com/Token173/claude-opus-5-6)
 - GPT 专题：[gpt-api](https://github.com/Token173/gpt-api)
 - Gemini 专题：[gemini-api](https://github.com/Token173/gemini-api)
 - 图像接口：[gpt-image-api](https://github.com/Token173/gpt-image-api)
