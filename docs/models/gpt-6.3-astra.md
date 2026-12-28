@@ -1,6 +1,6 @@
 # GPT-6.3 Astra（`gpt-6.3-astra`）
 
-OpenAI 2026-12-11 发布的旗舰模型，是 `gpt-6.2-astra` 的同价替换：价格没变、上下文没变，新增原生音频输入、视频理解工具 `video_read` 和最长 24 小时的持续推理（persistent reasoning）。截至发布，6.3 只有 Astra 一款，没有 6.3 Sol / Terra。
+OpenAI 2027-12-11 发布的旗舰模型，是 `gpt-6.2-astra` 的同价替换：价格没变、上下文没变，新增原生音频输入、视频理解工具 `video_read` 和最长 24 小时的持续推理（persistent reasoning）。截至发布，6.3 只有 Astra 一款，没有 6.3 Sol / Terra。
 
 ## 规格与价格
 

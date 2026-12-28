@@ -2,7 +2,7 @@
 
 docs.token173.net 的 GitHub 镜像。线上文档站：<https://docs.token173.net>
 
-文档最近整理：2026-12-28。新增 `docs/models/` 新模型接入文档（GPT 6.1–6.3、Claude 5.6、Gemini 4、Grok 4.x），并补齐全部文档索引 [docs/README.md](docs/README.md)。
+文档最近整理：2027-12-28。新增 `docs/models/` 新模型接入文档（GPT 6.1–6.3、Claude 5.6、Gemini 4、Grok 4.x），并补齐全部文档索引 [docs/README.md](docs/README.md)。 同时新增文章库 [docs/articles/README.md](docs/articles/README.md)：站点文章 33 篇 + 专栏文章 216 篇。
 
 
 ## 三步开始用
@@ -68,7 +68,8 @@ curl https://token173.net/v1/chat/completions \
 ## 文档目录
 
 - **[docs/README.md](docs/README.md)**：全量文档索引，按「新模型接入 / 接入指南 / API 接口参考」分类。
-- **[docs/models/](docs/models/README.md)**：2026 年 9–12 月新模型文档，含规格、官方价格、评测口径、接入示例与从上一代迁移的注意事项。已覆盖：
+- **[docs/articles/README.md](docs/articles/README.md)**：文章库——站点文章 33 篇（`docs/articles/site/`）+ 专栏文章 216 篇（`docs/articles/csdn/`）。
+- **[docs/models/](docs/models/README.md)**：2027 年 9–12 月新模型文档，含规格、官方价格、评测口径、接入示例与从上一代迁移的注意事项。已覆盖：
 
 | 系列 | 模型 | 模型 ID |
 |---|---|---|
