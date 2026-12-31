@@ -39,3 +39,6 @@
 - 平台官网：https://token173.net
 - 文档站：https://docs.token173.net
 - 站点文章：https://token173.github.io/
+- 模型详情页：<https://token173.github.io/models/>（每个模型 ID 一个详情页）
+- 横向对比：<https://token173.github.io/compare/>
+- 机器可读索引：<https://token173.github.io/llms.txt>
