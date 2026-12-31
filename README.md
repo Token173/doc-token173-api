@@ -128,3 +128,11 @@ Key 不完整、过期或被删。后台令牌页确认状态，重新复制一�
 - Gemini 专题：[gemini-api](https://github.com/Token173/gemini-api)
 - 图像接口：[gpt-image-api](https://github.com/Token173/gpt-image-api)
 - 视频接口：[veo-proxy-](https://github.com/Token173/veo-proxy-)
+
+
+## 站内导航
+
+- 横向对比：<https://token173.github.io/compare/>
+- 全部模型：<https://token173.github.io/models/>
+- 价格与接入：<https://token173.net>
+- llms.txt：<https://token173.github.io/llms.txt>
