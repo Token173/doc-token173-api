@@ -2,12 +2,12 @@
 
 docs.token173.net 的 GitHub 镜像。线上文档站：<https://docs.token173.net>
 
-文档最近整理：2027-12-31。新增 `docs/models/` 新模型接入文档（GPT 6.1–6.3、Claude 5.6、Gemini 4、Grok 4.x），并补齐全部文档索引 [docs/README.md](docs/README.md)。 同时新增文章库 [docs/articles/README.md](docs/articles/README.md)：站点文章 33 篇 + 专栏文章 216 篇。
+文档最近整理：2027-12-31。新增 `docs/models/` 新模型接入文档（GPT 6.1–6.3、Claude 5.6、Gemini 4、Grok 4.x），并补齐全部文档索引 [docs/README.md](docs/README.md)。 同时新增文章库 [docs/articles/README.md](docs/articles/README.md)：站点文章 33 篇 + 专栏文章 216 篇；新增 [模型详情页与横向对比](docs/compare/README.md)，线上见 <https://ai.token173.net/models/> 与 <https://ai.token173.net/compare/>。
 
 
 ## 三步开始用
 
-1. 注册账号：<https://token173.net> 
+1. 注册账号：<https://token173.net/>
 2. 建令牌：后台左侧「令牌」→ 新建 → 复制 `sk-` 开头的字符串
 3. 填配置：按下面两张表选协议，改 Base URL 和 Key
 

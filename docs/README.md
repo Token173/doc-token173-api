@@ -1,13 +1,13 @@
 # 文档索引
 
-本目录是 [docs.token173.net](https://docs.token173.net) 的 GitHub 镜像，2027-12-28 完成一次整理：
+本目录是 [docs.token173.net](https://docs.token173.net) 的 GitHub 镜像，2027-12-31 完成一次整理：
 
 - 新增 **新模型接入文档** `docs/models/`：GPT 6.1–6.3、Claude 5.6、Gemini 4、Grok 4.x 的规格、价格、评测、接入示例与迁移清单。
 - 统一充值口径为「2 元 = 1 美元额度」，与仓库 README 保持一致。
 - 本页为自动生成的目录，按分类列出全部文档。
 
 
-另新增 **模型详情页与横向对比**：32 个模型详情页（`https://ai.token173.net/models/<模型 ID>/`），4 篇横向对比见 [compare/README.md](compare/README.md)，机器可读索引见 <https://ai.token173.net/llms.txt>。
+另新增 **模型详情页与横向对比**：34 个模型详情页（`https://ai.token173.net/models/<模型 ID>/`），4 篇横向对比见 [compare/README.md](compare/README.md)，机器可读索引见 <https://ai.token173.net/llms.txt>。
 
 另新增 **文章库** `docs/articles/`：站点文章 33 篇（`site/`）与专栏文章 216 篇（`csdn/`），统一索引见 [articles/README.md](articles/README.md)。
 
