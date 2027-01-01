@@ -1,3 +1,5 @@
+> 更多模型详情、横向对比与接入教程：<https://ai.token173.net/>
+
 # 2027年 Google Antigravity 换工具不丢配置
 
 > **摘要**：把 Claude Code、Codex 和 Cursor 的配置搬进 Google Antigravity，真正费时间的是导入后的验收。本文从项目规则串用、MCP 看得见却连不上等问题入手，梳理配置转换、权限重建、插件回滚和模型 API 接入的排查顺序。

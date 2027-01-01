@@ -1,3 +1,5 @@
+> 更多模型详情、横向对比与接入教程：<https://ai.token173.net/>
+
 # 2027年 DeepSeek Harness×ONLYOFFICE双写选型
 
 > **摘要**：给 DeepSeek Harness 选 Office 插件，先看 Agent 改的是磁盘文件、用户窗口，还是在线协同会话。这里对照六种接入方案，拆解 ONLYOFFICE 双插件与网关的职责，并给出独立编辑身份、冲突拦截、草稿审批和模型接口的落地清单。

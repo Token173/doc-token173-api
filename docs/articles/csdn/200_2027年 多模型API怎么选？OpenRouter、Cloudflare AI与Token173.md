@@ -1,3 +1,5 @@
+> 更多模型详情、横向对比与接入教程：<https://ai.token173.net/>
+
 # 2027年 多模型API怎么选？OpenRouter、Cloudflare AI与Token173
 
 > **摘要**：给应用加上第二个模型，接口只是第一道关。本文从现有账户、请求链路和账单归属出发，比较 OpenRouter、Cloudflare AI Gateway 与 Token173 的接入方式，并给出一套覆盖协议兼容、并发、延迟和费用的上线前验证清单。

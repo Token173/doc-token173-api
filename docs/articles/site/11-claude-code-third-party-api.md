@@ -1,3 +1,5 @@
+> 更多模型详情、横向对比与接入教程：<https://ai.token173.net/>
+
 # 国内直连 Claude：把 Claude Code 指到第三方 API 的完整配置
 
 Claude Code 走的是 Anthropic 协议，不是 OpenAI 那套。很多聚合站只给一个 OpenAI 兼容地址，直接填进去会 401 或者干脆不认。这篇把配置和排错完整过一遍。

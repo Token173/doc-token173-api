@@ -1,3 +1,5 @@
+> 更多模型详情、横向对比与接入教程：<https://ai.token173.net/>
+
 # 2027年 DeepSeek Harness：配好 MCP 与模型 API
 
 > **摘要**：升级 DeepSeek Harness 后找不到 MCP 入口，或者桌面端改完配置、Web UI 却毫无变化？这篇教程从确认当前 Profile 入手，演示如何启用连接器、迁移已有工具，并接入官方模型 API 或兼容网关，再用常见报错定位凭据、协议和工具加载问题。

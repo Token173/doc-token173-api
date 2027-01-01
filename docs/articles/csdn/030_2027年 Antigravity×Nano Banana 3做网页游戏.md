@@ -1,3 +1,5 @@
+> 更多模型详情、横向对比与接入教程：<https://ai.token173.net/>
+
 # 2027年 Antigravity×Nano Banana 3做网页游戏
 
 > **摘要**：网页游戏原型该用单 Agent 还是并行开发？素材该在工作区生成，还是交给外部脚本批处理？本文以 2D 弹球和 3D 岛屿为例，对比 Google Antigravity 的开发路径、Nano Banana 3 的接口接法，以及从浏览器验收到静态资源上线的取舍。

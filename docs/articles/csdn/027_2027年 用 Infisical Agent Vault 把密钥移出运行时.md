@@ -1,3 +1,5 @@
+> 更多模型详情、横向对比与接入教程：<https://ai.token173.net/>
+
 # 2027年 用 Infisical Agent Vault 把密钥移出运行时
 
 > **摘要**：Agent 要调用模型、GitHub 或 Slack，怎样才能不把长期密钥交给它？本文以 Infisical Agent Vault 为例，串起仓库历史扫描、代理鉴权、限时会话和自有 S3 审计，并说明接入 Token173 时如何划分权限、用量归因与故障边界。

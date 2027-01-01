@@ -1,3 +1,5 @@
+> 更多模型详情、横向对比与接入教程：<https://ai.token173.net/>
+
 # GPT-6.1 到 GPT-6.2：Astra、Sol、Terra 四个型号怎么放进同一张表
 
 11 月 18 日早上打开控制台，模型列表里并排躺着 `gpt-6.2-astra`、`gpt-6.2-sol`、`gpt-6.1-sol`、`gpt-6.1-terra`，再往下是 `gpt-6-astra`、`gpt-6-sol`、`gpt-5.6-sol`。两个月内上了四个新型号，第一反应很容易变成「挑名字里数字最大的那个」。

@@ -1,3 +1,5 @@
+> 更多模型详情、横向对比与接入教程：<https://ai.token173.net/>
+
 # Claude Code 和 Cursor 接中转 API：一套配置管住所有编程工具
 
 麻烦不在接口本身，在工具太杂。Claude Code 说 Anthropic 协议，Cursor 说 OpenAI 兼容，Codex CLI 又是自己的一套配置文件，Cherry Studio、Cline、TRAE 各有各的填写入口。每个工具里塞一把 Key，换平台时挨个改，还容易漏。

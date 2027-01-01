@@ -1,3 +1,5 @@
+> 更多模型详情、横向对比与接入教程：<https://ai.token173.net/>
+
 # 2027年 Claude选型：Fable/Opus/Sonnet/Haiku
 
 > **摘要**：给 Claude 做生产选型，可先用 Sonnet 建立基线，再按任务难度、首字延迟和账单决定何时升级或降档。本文并排比较四款模型的规格、价格与配额，梳理旧请求迁移时容易遇到的接口错误，并给出 Anthropic 直连及第三方网关的 Python 接入示例。

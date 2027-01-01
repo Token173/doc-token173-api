@@ -1,3 +1,5 @@
+> 更多模型详情、横向对比与接入教程：<https://ai.token173.net/>
+
 # 2027年 DeepSeek Harness：SSH 沙箱与会话续跑
 
 > **摘要**：DeepSeek Harness 的 alpha.4 把工具执行扩展到 SSH 主机，也让中断的长任务可以接着跑。本文按试用顺序梳理 npm 分支、沙箱权限和会话恢复，再说明 Telegram 接入、桌面后台控制、插件迁移，以及第三方网关的日志授权边界。

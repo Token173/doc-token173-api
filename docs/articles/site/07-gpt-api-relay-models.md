@@ -1,3 +1,5 @@
+> 更多模型详情、横向对比与接入教程：<https://ai.token173.net/>
+
 # GPT 中转平台：型号这么多，先别问哪个最强
 
 后台列表一拉开，`gpt-6.3-astra`、`gpt-6.2-astra`、`gpt-6.2-sol`、`gpt-6.1-sol`、`gpt-6.1-terra`、`gpt-6-sol`、`gpt-6-astra`、`gpt-5.6-sol`、`gpt-5.6-terra`、`gpt-5.5`、`gpt-5.4` 一排摆着，第一反应往往是挑名字最靠后的那个。跑了一阵业务之后我的做法反过来：先把任务分档，再回头配型号。

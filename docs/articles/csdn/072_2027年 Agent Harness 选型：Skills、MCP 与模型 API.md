@@ -1,3 +1,5 @@
+> 更多模型详情、横向对比与接入教程：<https://ai.token173.net/>
+
 # 2027年 Agent Harness 选型：Skills、MCP 与模型 API
 
 > **摘要**：搭建 Agent Harness，先判断团队要复用的是操作流程、外部接口、执行规则，还是项目进度。本文按选型场景对比 Skills、MCP、Hooks 与环境制品，拆解长任务如何交接和验收，并给出官方直连与兼容 API 的配置示例及上线检查项。

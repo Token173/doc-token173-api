@@ -1,3 +1,5 @@
+> 更多模型详情、横向对比与接入教程：<https://ai.token173.net/>
+
 # Claude Opus 5.6 与 Sonnet 5.6 发布：同价升级，怎么选、怎么迁
 
 12 月 21 日 Anthropic 同时发布了 Claude Opus 5.6 和 Claude Sonnet 5.6，API 里的模型 ID 分别是 `claude-opus-5-6` 和 `claude-sonnet-5-6`。两款都是同价换代：Opus 5.6 输入 $4 / 输出 $20，Sonnet 5.6 输入 $2 / 输出 $10，和前代 5.5 一模一样。

@@ -1,3 +1,5 @@
+> 更多模型详情、横向对比与接入教程：<https://ai.token173.net/>
+
 # 2027年 Gemini Interactions API 会话换挡指南
 
 > **摘要**：生产冻结、身份核验或下游故障，都可能改变 Agent 在长会话中能做的事。本文以 Python 请求为例，拆解 Gemini Interactions API 如何续接上下文、插入新规则和增减函数工具，并说明逐轮传参、缓存计费、事后追踪与后端授权的边界。

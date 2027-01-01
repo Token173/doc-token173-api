@@ -1,3 +1,5 @@
+> 更多模型详情、横向对比与接入教程：<https://ai.token173.net/>
+
 # 2027年 Firecrawl 实战：给 Agent 接入网页与实时数据
 
 > **摘要**：Agent 搜到了链接，却还是答不准？问题往往出在取数和内容整理。本文用 CLI、Python SDK 与 MCP 跑通 Firecrawl，比较本地、云端和自托管的能力差异，再介绍如何接入 Alexandria 数据源，以及怎样把抓取 credits 与模型 Token 分开核算。

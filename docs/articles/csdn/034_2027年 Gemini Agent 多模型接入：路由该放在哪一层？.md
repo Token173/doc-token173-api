@@ -1,3 +1,5 @@
+> 更多模型详情、横向对比与接入教程：<https://ai.token173.net/>
+
 # 2027年 Gemini Agent 多模型接入：路由该放在哪一层？
 
 > **摘要**：Gemini Agent 接入 Claude 和 OpenAI 后，企业仍要决定模型路由由谁负责。本文从权限、账单和故障切换三个排查点出发，对照 Workspace 原生接入、ADK 与 Genkit 编排、API 网关三条路径，并给出 Minis 权限验证与网关验收的实操建议。
