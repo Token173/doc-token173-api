@@ -76,7 +76,7 @@ Preparedness Framework 评级与 6.2 系列同档：网络安全 Critical，生�
 
 - 平台官网：https://token173.net
 - GPT 专题：https://github.com/Token173/gpt-api
-- GPT 6.1–6.2 型号对照：https://token173.github.io/articles/gpt-6-1-6-2-astra-sol-terra/
-- GPT-6.3 Astra 发布解读：https://token173.github.io/articles/gpt-6-3-astra/
+- GPT 6.1–6.2 型号对照：https://ai.token173.net/articles/gpt-6-1-6-2-astra-sol-terra/
+- GPT-6.3 Astra 发布解读：https://ai.token173.net/articles/gpt-6-3-astra/
 
 型号、价格与计费档位会调整，接入前以平台控制台与 OpenAI 官方模型页当前公示为准。

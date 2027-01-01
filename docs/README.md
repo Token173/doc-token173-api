@@ -7,7 +7,7 @@
 - 本页为自动生成的目录，按分类列出全部文档。
 
 
-另新增 **模型详情页与横向对比**：32 个模型详情页（`https://token173.github.io/models/<模型 ID>/`），4 篇横向对比见 [compare/README.md](compare/README.md)，机器可读索引见 <https://token173.github.io/llms.txt>。
+另新增 **模型详情页与横向对比**：32 个模型详情页（`https://ai.token173.net/models/<模型 ID>/`），4 篇横向对比见 [compare/README.md](compare/README.md)，机器可读索引见 <https://ai.token173.net/llms.txt>。
 
 另新增 **文章库** `docs/articles/`：站点文章 33 篇（`site/`）与专栏文章 216 篇（`csdn/`），统一索引见 [articles/README.md](articles/README.md)。
 

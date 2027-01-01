@@ -33,4 +33,4 @@ curl https://token173.net/v1/chat/completions \
 ## 相关
 
 - 平台官网：https://token173.net
-- 接入记录：https://token173.github.io/articles/grok-api-relay-notes/
+- 接入记录：https://ai.token173.net/articles/grok-api-relay-notes/

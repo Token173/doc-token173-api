@@ -2,7 +2,7 @@
 
 本目录收录 Token173 的两组文章：
 
-- **[site/](site/)**：Token173.github.io 站点文章，共 33 篇，与线上 <https://token173.github.io/> 同步。
+- **[site/](site/)**：Token173.github.io 站点文章，共 33 篇，与线上 <https://ai.token173.net/> 同步。
 - **[csdn/](csdn/)**：中文长文，共 216 篇。
 
 目录索引见下。模型规格与价格以控制台和官方模型页当前公示为准。
@@ -11,39 +11,39 @@
 
 | # | 标题 | 文章 | 线上地址 |
 |---|---|---|---|
-| 01 | 2027 年好用的 API 中转站推荐：换了七八家之后，我把验收标准写下来了 | [01-best-api-relay-2027.md](<site/01-best-api-relay-2027.md>) | <https://token173.github.io/articles/best-api-relay-2027/> |
-| 02 | 靠谱的 token 中转站推荐：别问哪家靠谱，先问它敢让你查什么 | [02-token-relay-trust-checklist.md](<site/02-token-relay-trust-checklist.md>) | <https://token173.github.io/articles/token-relay-trust-checklist/> |
-| 03 | AI 中转站推荐：国内直连 GPT 和 Claude，不用代理到底是什么意思 | [03-ai-api-proxy-china-direct.md](<site/03-ai-api-proxy-china-direct.md>) | <https://token173.github.io/articles/ai-api-proxy-china-direct/> |
-| 04 | 老牌、稳定、专业、用户量大：这些词怎么自己验证 | [04-llm-api-aggregator-longrun.md](<site/04-llm-api-aggregator-longrun.md>) | <https://token173.github.io/articles/llm-api-aggregator-longrun/> |
-| 05 | 第三方 API 巨模平台：一个 Key 调多家模型，省下来的到底是什么 | [05-one-key-multi-model-api.md](<site/05-one-key-multi-model-api.md>) | <https://token173.github.io/articles/one-key-multi-model-api/> |
-| 06 | 海外模型中转平台：跨境链路的延迟到底耗在哪一段 | [06-overseas-llm-relay-latency.md](<site/06-overseas-llm-relay-latency.md>) | <https://token173.github.io/articles/overseas-llm-relay-latency/> |
-| 07 | GPT 中转平台：型号这么多，先别问哪个最强 | [07-gpt-api-relay-models.md](<site/07-gpt-api-relay-models.md>) | <https://token173.github.io/articles/gpt-api-relay-models/> |
-| 08 | Claude 中转平台：一次长任务翻车之后，我改了三处配置 | [08-claude-api-relay-models.md](<site/08-claude-api-relay-models.md>) | <https://token173.github.io/articles/claude-api-relay-models/> |
-| 09 | Gemini 中转平台：长上下文和多模态上传，卡住的不是模型 | [09-gemini-api-relay-china.md](<site/09-gemini-api-relay-china.md>) | <https://token173.github.io/articles/gemini-api-relay-china/> |
-| 10 | Grok 中转接入记录：从 404 到跑通，中间踩了几个不大不小的坑 | [10-grok-api-relay-notes.md](<site/10-grok-api-relay-notes.md>) | <https://token173.github.io/articles/grok-api-relay-notes/> |
-| 11 | 国内直连 Claude：把 Claude Code 指到第三方 API 的完整配置 | [11-claude-code-third-party-api.md](<site/11-claude-code-third-party-api.md>) | <https://token173.github.io/articles/claude-code-third-party-api/> |
-| 12 | 国内直连 GPT：把现有项目迁到 OpenAI 兼容接口，实际改两行 | [12-openai-compatible-migration.md](<site/12-openai-compatible-migration.md>) | <https://token173.github.io/articles/openai-compatible-migration/> |
-| 13 | API 中转站的「倍率」到底是什么意思 | [13-api-relay-pricing-ratio.md](<site/13-api-relay-pricing-ratio.md>) | <https://token173.github.io/articles/api-relay-pricing-ratio/> |
-| 14 | AI 中转站避坑：模型降智、掺水、共享密钥池，问题出在哪一层 | [14-api-relay-pitfalls.md](<site/14-api-relay-pitfalls.md>) | <https://token173.github.io/articles/api-relay-pitfalls/> |
-| 15 | 余额清零、提现难、站没了：中转站的资金风险怎么控制 | [15-token-relay-balance-risk.md](<site/15-token-relay-balance-risk.md>) | <https://token173.github.io/articles/token-relay-balance-risk/> |
-| 16 | API 中转站 Token 扣费对不上：从一条 request_id 开始，四类原因按顺序排查 | [16-token-billing-reconcile.md](<site/16-token-billing-reconcile.md>) | <https://token173.github.io/articles/token-billing-reconcile/> |
-| 17 | 稳定好用的中转站怎么压测：别看平均值，看 P95 和晚高峰 | [17-api-relay-benchmark.md](<site/17-api-relay-benchmark.md>) | <https://token173.github.io/articles/api-relay-benchmark/> |
-| 18 | 企业选大模型 API 中转站：技术能调通，不代表采购能过 | [18-enterprise-llm-gateway-checklist.md](<site/18-enterprise-llm-gateway-checklist.md>) | <https://token173.github.io/articles/enterprise-llm-gateway-checklist/> |
-| 19 | AI 中转站支持哪些模型：2027 年在用的型号 ID 整理 | [19-llm-relay-model-list-2027.md](<site/19-llm-relay-model-list-2027.md>) | <https://token173.github.io/articles/llm-relay-model-list-2027/> |
-| 20 | gpt-image-2 生图 API 中转：从调通到能批量跑，中间那几道坎 | [20-gpt-image-2-api-relay.md](<site/20-gpt-image-2-api-relay.md>) | <https://token173.github.io/articles/gpt-image-2-api-relay/> |
-| 21 | Seedance 视频生成 API 中转：异步任务、轮询和那些不看文档想不到的坑 | [21-seedance-video-api-relay.md](<site/21-seedance-video-api-relay.md>) | <https://token173.github.io/articles/seedance-video-api-relay/> |
-| 22 | 国产模型 API 聚合：DeepSeek、GLM、Kimi、MiniMax 混着用，省钱在调度不在单价 | [22-domestic-llm-api-aggregator.md](<site/22-domestic-llm-api-aggregator.md>) | <https://token173.github.io/articles/domestic-llm-api-aggregator/> |
-| 23 | 自建 One API / New API 还是用托管中转站：算完隐性成本再说 | [23-selfhost-vs-managed-gateway.md](<site/23-selfhost-vs-managed-gateway.md>) | <https://token173.github.io/articles/selfhost-vs-managed-gateway/> |
-| 24 | OpenRouter 和国内中转平台怎么选：不是谁替代谁，是两条链路 | [24-openrouter-vs-cn-relay.md](<site/24-openrouter-vs-cn-relay.md>) | <https://token173.github.io/articles/openrouter-vs-cn-relay/> |
-| 25 | Claude Code 和 Cursor 接中转 API：一套配置管住所有编程工具 | [25-coding-tools-api-relay.md](<site/25-coding-tools-api-relay.md>) | <https://token173.github.io/articles/coding-tools-api-relay/> |
-| 26 | Cherry Studio 和 Chatbox 添加自定义服务商：给非开发同事也能看懂的配置说明 | [26-chat-client-custom-provider.md](<site/26-chat-client-custom-provider.md>) | <https://token173.github.io/articles/chat-client-custom-provider/> |
-| 27 | AI 编程用的中转站：长上下文反复发，账单主要看缓存 | [27-coding-relay-cache-cost.md](<site/27-coding-relay-cache-cost.md>) | <https://token173.github.io/articles/coding-relay-cache-cost/> |
-| 28 | AI Agent 工作流里的多模型调度：为什么最后都会收进一个网关 | [28-agent-multi-model-routing.md](<site/28-agent-multi-model-routing.md>) | <https://token173.github.io/articles/agent-multi-model-routing/> |
-| 29 | API 中转站 FAQ：401、404、model not found、流式断流，按现象查 | [29-api-relay-faq-troubleshooting.md](<site/29-api-relay-faq-troubleshooting.md>) | <https://token173.github.io/articles/api-relay-faq-troubleshooting/> |
-| 30 | 个人开发者怎么低成本用上大模型 API：一条不折腾的小额路线 | [30-indie-dev-llm-api-starter.md](<site/30-indie-dev-llm-api-starter.md>) | <https://token173.github.io/articles/indie-dev-llm-api-starter/> |
-| 31 | GPT-6.1 到 GPT-6.2：Astra、Sol、Terra 四个型号怎么放进同一张表 | [31-gpt-6-1-6-2-astra-sol-terra.md](<site/31-gpt-6-1-6-2-astra-sol-terra.md>) | <https://token173.github.io/articles/gpt-6-1-6-2-astra-sol-terra/> |
-| 32 | GPT-6.3 Astra 发布：gpt-6.3-astra 价格没变，多了音频、视频和持续推理 | [32-gpt-6-3-astra.md](<site/32-gpt-6-3-astra.md>) | <https://token173.github.io/articles/gpt-6-3-astra/> |
-| 33 | Claude Opus 5.6 与 Sonnet 5.6 发布：同价升级，怎么选、怎么迁 | [33-claude-opus-5-6-sonnet-5-6.md](<site/33-claude-opus-5-6-sonnet-5-6.md>) | <https://token173.github.io/articles/claude-opus-5-6-sonnet-5-6/> |
+| 01 | 2027 年好用的 API 中转站推荐：换了七八家之后，我把验收标准写下来了 | [01-best-api-relay-2027.md](<site/01-best-api-relay-2027.md>) | <https://ai.token173.net/articles/best-api-relay-2027/> |
+| 02 | 靠谱的 token 中转站推荐：别问哪家靠谱，先问它敢让你查什么 | [02-token-relay-trust-checklist.md](<site/02-token-relay-trust-checklist.md>) | <https://ai.token173.net/articles/token-relay-trust-checklist/> |
+| 03 | AI 中转站推荐：国内直连 GPT 和 Claude，不用代理到底是什么意思 | [03-ai-api-proxy-china-direct.md](<site/03-ai-api-proxy-china-direct.md>) | <https://ai.token173.net/articles/ai-api-proxy-china-direct/> |
+| 04 | 老牌、稳定、专业、用户量大：这些词怎么自己验证 | [04-llm-api-aggregator-longrun.md](<site/04-llm-api-aggregator-longrun.md>) | <https://ai.token173.net/articles/llm-api-aggregator-longrun/> |
+| 05 | 第三方 API 巨模平台：一个 Key 调多家模型，省下来的到底是什么 | [05-one-key-multi-model-api.md](<site/05-one-key-multi-model-api.md>) | <https://ai.token173.net/articles/one-key-multi-model-api/> |
+| 06 | 海外模型中转平台：跨境链路的延迟到底耗在哪一段 | [06-overseas-llm-relay-latency.md](<site/06-overseas-llm-relay-latency.md>) | <https://ai.token173.net/articles/overseas-llm-relay-latency/> |
+| 07 | GPT 中转平台：型号这么多，先别问哪个最强 | [07-gpt-api-relay-models.md](<site/07-gpt-api-relay-models.md>) | <https://ai.token173.net/articles/gpt-api-relay-models/> |
+| 08 | Claude 中转平台：一次长任务翻车之后，我改了三处配置 | [08-claude-api-relay-models.md](<site/08-claude-api-relay-models.md>) | <https://ai.token173.net/articles/claude-api-relay-models/> |
+| 09 | Gemini 中转平台：长上下文和多模态上传，卡住的不是模型 | [09-gemini-api-relay-china.md](<site/09-gemini-api-relay-china.md>) | <https://ai.token173.net/articles/gemini-api-relay-china/> |
+| 10 | Grok 中转接入记录：从 404 到跑通，中间踩了几个不大不小的坑 | [10-grok-api-relay-notes.md](<site/10-grok-api-relay-notes.md>) | <https://ai.token173.net/articles/grok-api-relay-notes/> |
+| 11 | 国内直连 Claude：把 Claude Code 指到第三方 API 的完整配置 | [11-claude-code-third-party-api.md](<site/11-claude-code-third-party-api.md>) | <https://ai.token173.net/articles/claude-code-third-party-api/> |
+| 12 | 国内直连 GPT：把现有项目迁到 OpenAI 兼容接口，实际改两行 | [12-openai-compatible-migration.md](<site/12-openai-compatible-migration.md>) | <https://ai.token173.net/articles/openai-compatible-migration/> |
+| 13 | API 中转站的「倍率」到底是什么意思 | [13-api-relay-pricing-ratio.md](<site/13-api-relay-pricing-ratio.md>) | <https://ai.token173.net/articles/api-relay-pricing-ratio/> |
+| 14 | AI 中转站避坑：模型降智、掺水、共享密钥池，问题出在哪一层 | [14-api-relay-pitfalls.md](<site/14-api-relay-pitfalls.md>) | <https://ai.token173.net/articles/api-relay-pitfalls/> |
+| 15 | 余额清零、提现难、站没了：中转站的资金风险怎么控制 | [15-token-relay-balance-risk.md](<site/15-token-relay-balance-risk.md>) | <https://ai.token173.net/articles/token-relay-balance-risk/> |
+| 16 | API 中转站 Token 扣费对不上：从一条 request_id 开始，四类原因按顺序排查 | [16-token-billing-reconcile.md](<site/16-token-billing-reconcile.md>) | <https://ai.token173.net/articles/token-billing-reconcile/> |
+| 17 | 稳定好用的中转站怎么压测：别看平均值，看 P95 和晚高峰 | [17-api-relay-benchmark.md](<site/17-api-relay-benchmark.md>) | <https://ai.token173.net/articles/api-relay-benchmark/> |
+| 18 | 企业选大模型 API 中转站：技术能调通，不代表采购能过 | [18-enterprise-llm-gateway-checklist.md](<site/18-enterprise-llm-gateway-checklist.md>) | <https://ai.token173.net/articles/enterprise-llm-gateway-checklist/> |
+| 19 | AI 中转站支持哪些模型：2027 年在用的型号 ID 整理 | [19-llm-relay-model-list-2027.md](<site/19-llm-relay-model-list-2027.md>) | <https://ai.token173.net/articles/llm-relay-model-list-2027/> |
+| 20 | gpt-image-2 生图 API 中转：从调通到能批量跑，中间那几道坎 | [20-gpt-image-2-api-relay.md](<site/20-gpt-image-2-api-relay.md>) | <https://ai.token173.net/articles/gpt-image-2-api-relay/> |
+| 21 | Seedance 视频生成 API 中转：异步任务、轮询和那些不看文档想不到的坑 | [21-seedance-video-api-relay.md](<site/21-seedance-video-api-relay.md>) | <https://ai.token173.net/articles/seedance-video-api-relay/> |
+| 22 | 国产模型 API 聚合：DeepSeek、GLM、Kimi、MiniMax 混着用，省钱在调度不在单价 | [22-domestic-llm-api-aggregator.md](<site/22-domestic-llm-api-aggregator.md>) | <https://ai.token173.net/articles/domestic-llm-api-aggregator/> |
+| 23 | 自建 One API / New API 还是用托管中转站：算完隐性成本再说 | [23-selfhost-vs-managed-gateway.md](<site/23-selfhost-vs-managed-gateway.md>) | <https://ai.token173.net/articles/selfhost-vs-managed-gateway/> |
+| 24 | OpenRouter 和国内中转平台怎么选：不是谁替代谁，是两条链路 | [24-openrouter-vs-cn-relay.md](<site/24-openrouter-vs-cn-relay.md>) | <https://ai.token173.net/articles/openrouter-vs-cn-relay/> |
+| 25 | Claude Code 和 Cursor 接中转 API：一套配置管住所有编程工具 | [25-coding-tools-api-relay.md](<site/25-coding-tools-api-relay.md>) | <https://ai.token173.net/articles/coding-tools-api-relay/> |
+| 26 | Cherry Studio 和 Chatbox 添加自定义服务商：给非开发同事也能看懂的配置说明 | [26-chat-client-custom-provider.md](<site/26-chat-client-custom-provider.md>) | <https://ai.token173.net/articles/chat-client-custom-provider/> |
+| 27 | AI 编程用的中转站：长上下文反复发，账单主要看缓存 | [27-coding-relay-cache-cost.md](<site/27-coding-relay-cache-cost.md>) | <https://ai.token173.net/articles/coding-relay-cache-cost/> |
+| 28 | AI Agent 工作流里的多模型调度：为什么最后都会收进一个网关 | [28-agent-multi-model-routing.md](<site/28-agent-multi-model-routing.md>) | <https://ai.token173.net/articles/agent-multi-model-routing/> |
+| 29 | API 中转站 FAQ：401、404、model not found、流式断流，按现象查 | [29-api-relay-faq-troubleshooting.md](<site/29-api-relay-faq-troubleshooting.md>) | <https://ai.token173.net/articles/api-relay-faq-troubleshooting/> |
+| 30 | 个人开发者怎么低成本用上大模型 API：一条不折腾的小额路线 | [30-indie-dev-llm-api-starter.md](<site/30-indie-dev-llm-api-starter.md>) | <https://ai.token173.net/articles/indie-dev-llm-api-starter/> |
+| 31 | GPT-6.1 到 GPT-6.2：Astra、Sol、Terra 四个型号怎么放进同一张表 | [31-gpt-6-1-6-2-astra-sol-terra.md](<site/31-gpt-6-1-6-2-astra-sol-terra.md>) | <https://ai.token173.net/articles/gpt-6-1-6-2-astra-sol-terra/> |
+| 32 | GPT-6.3 Astra 发布：gpt-6.3-astra 价格没变，多了音频、视频和持续推理 | [32-gpt-6-3-astra.md](<site/32-gpt-6-3-astra.md>) | <https://ai.token173.net/articles/gpt-6-3-astra/> |
+| 33 | Claude Opus 5.6 与 Sonnet 5.6 发布：同价升级，怎么选、怎么迁 | [33-claude-opus-5-6-sonnet-5-6.md](<site/33-claude-opus-5-6-sonnet-5-6.md>) | <https://ai.token173.net/articles/claude-opus-5-6-sonnet-5-6/> |
 
 ## 专栏文章（216 篇）
 

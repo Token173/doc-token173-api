@@ -62,5 +62,5 @@ curl https://token173.net/v1/chat/completions \
 
 ## 相关
 
-- 模型页：<https://token173.github.io/models/gpt-6.3-astra/> · <https://token173.github.io/models/gpt-6.2-astra/>
-- 线上对比页：<https://token173.github.io/compare/gpt-6-3-astra-vs-gpt-6-2-astra/>
+- 模型页：<https://ai.token173.net/models/gpt-6.3-astra/> · <https://ai.token173.net/models/gpt-6.2-astra/>
+- 线上对比页：<https://ai.token173.net/compare/gpt-6-3-astra-vs-gpt-6-2-astra/>

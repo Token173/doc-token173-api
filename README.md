@@ -68,7 +68,7 @@ curl https://token173.net/v1/chat/completions \
 ## 文档目录
 
 - **[docs/README.md](docs/README.md)**：全量文档索引，按「新模型接入 / 接入指南 / API 接口参考」分类。
-- **[docs/compare/README.md](docs/compare/README.md)**：模型横向对比（GPT-6.3 Astra vs Claude Opus 5.6 等 4 组），线上见 <https://token173.github.io/compare/>。
+- **[docs/compare/README.md](docs/compare/README.md)**：模型横向对比（GPT-6.3 Astra vs Claude Opus 5.6 等 4 组），线上见 <https://ai.token173.net/compare/>。
 - **[docs/articles/README.md](docs/articles/README.md)**：文章库——站点文章 33 篇（`docs/articles/site/`）+ 专栏文章 216 篇（`docs/articles/csdn/`）。
 - **[docs/models/](docs/models/README.md)**：2027 年 9–12 月新模型文档，含规格、官方价格、评测口径、接入示例与从上一代迁移的注意事项。已覆盖：
 
@@ -132,7 +132,7 @@ Key 不完整、过期或被删。后台令牌页确认状态，重新复制一�
 
 ## 站内导航
 
-- 横向对比：<https://token173.github.io/compare/>
-- 全部模型：<https://token173.github.io/models/>
+- 横向对比：<https://ai.token173.net/compare/>
+- 全部模型：<https://ai.token173.net/models/>
 - 价格与接入：<https://token173.net>
-- llms.txt：<https://token173.github.io/llms.txt>
+- llms.txt：<https://ai.token173.net/llms.txt>

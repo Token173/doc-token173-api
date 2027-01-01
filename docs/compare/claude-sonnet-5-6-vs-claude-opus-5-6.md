@@ -63,5 +63,5 @@ Sonnet 5.6 默认 effort 由 5.5 的 High 降到 Medium；对效果敏感的调�
 
 ## 相关
 
-- 模型页：<https://token173.github.io/models/claude-sonnet-5-6/> · <https://token173.github.io/models/claude-opus-5-6/>
-- 线上对比页：<https://token173.github.io/compare/claude-sonnet-5-6-vs-claude-opus-5-6/>
+- 模型页：<https://ai.token173.net/models/claude-sonnet-5-6/> · <https://ai.token173.net/models/claude-opus-5-6/>
+- 线上对比页：<https://ai.token173.net/compare/claude-sonnet-5-6-vs-claude-opus-5-6/>

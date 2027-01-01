@@ -69,4 +69,4 @@ Base URL 用 `https://token173.net`，**不要带 `/v1`**（Claude Code 里设 `
 - 平台官网：https://token173.net
 - Claude 全系接入：https://github.com/Token173/claude-api
 - Claude 5.6 专题：https://github.com/Token173/claude-opus-5-6
-- 发布解读：https://token173.github.io/articles/claude-opus-5-6-sonnet-5-6/
+- 发布解读：https://ai.token173.net/articles/claude-opus-5-6-sonnet-5-6/

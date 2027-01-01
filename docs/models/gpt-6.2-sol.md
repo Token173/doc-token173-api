@@ -51,4 +51,4 @@ print(r.choices[0].message.content)
 
 - 平台官网：https://token173.net
 - GPT 专题：https://github.com/Token173/gpt-api
-- 三档绑法：https://token173.github.io/articles/gpt-6-3-astra/
+- 三档绑法：https://ai.token173.net/articles/gpt-6-3-astra/
